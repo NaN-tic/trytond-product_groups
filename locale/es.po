@@ -89,3 +89,11 @@ msgstr "Grupo"
 msgctxt "view:product.group:"
 msgid "Groups"
 msgstr "Grupos"
+
+msgctxt "model:product.group,string:"
+msgid "Product Group"
+msgstr "Grupo"
+
+msgctxt "model:product.group-product.template,string:"
+msgid "Product Group - Product Template"
+msgstr "Grupo - Plantilla de producto"
